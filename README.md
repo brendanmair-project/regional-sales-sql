@@ -33,4 +33,4 @@ Techniques: joins, aggregation, window functions (`ROW_NUMBER`, `OVER (PARTITION
 | Query and aggregate by channel, team, region and warehouse | SQL |
 | Dashboards for channel profit by year, team quantity over time, and shipments across six warehouses | Tableau |
 
-The data is a public dataset of sales records. Figures are read from the dashboard, so each is approximate.
+The data is a public dataset of sales records.
